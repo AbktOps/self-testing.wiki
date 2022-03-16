@@ -317,7 +317,7 @@ kubectl delete -f cluster_ip.yaml -f nodeport.yaml -f service_lb.yaml
 
 Delete all the pods by following command
 ```
-kubectl apply -f app1.yaml -f application1.yaml -f application2.yaml -f application.yaml
+kubectl delete -f app1.yaml -f application1.yaml -f application2.yaml -f application.yaml
 ```
 
 Switch from the current namespaces to any other and delete the namespace which we have created above team1

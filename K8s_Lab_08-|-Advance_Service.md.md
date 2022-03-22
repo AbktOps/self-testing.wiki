@@ -252,7 +252,7 @@ body {
 
 Delete all the services by following command
 ```
-kubectl delete -f headless_service.yaml -f normal-service.yaml -f externalname_service.yaml
+kubectl delete -f headless_service.yaml -f normal_service.yaml -f externalname_service.yaml
 ```
 
 Delete the deployment by following command
